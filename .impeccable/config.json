@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-12-21T07:51:13.848Z",
+        "reason": "Claude: canon card intentionally depicts the category-standard party-app look for comparison; throwaway decision sketch, not shipped"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-12-21T08:49:09.155Z",
+        "reason": "Claude: unchosen decision-round sketch of a rejected direction; its fonts are intentionally outside the shipped Pinball system and never ship"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-segment.html"
+        ],
+        "createdAt": "2026-12-21T08:49:09.254Z",
+        "reason": "Claude: unchosen decision-round sketch of a rejected direction; its fonts are intentionally outside the shipped Pinball system and never ship"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-12-21T08:49:09.367Z",
+        "reason": "Claude: unchosen decision-round sketch of a rejected direction; its fonts are intentionally outside the shipped Pinball system and never ship"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-deco.html"
+        ],
+        "createdAt": "2026-12-21T08:49:09.465Z",
+        "reason": "Claude: unchosen decision-round sketch of a rejected direction; its fonts are intentionally outside the shipped Pinball system and never ship"
+      }
+    ]
+  }
+}

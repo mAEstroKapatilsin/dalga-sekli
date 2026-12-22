@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>Segment sketch</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#0d0c0b;--red:#ff3b1f;--amber:#ffb000;--green:#36f07a;--ghost:#221d1a}
+*{box-sizing:border-box;margin:0}
+body{width:390px;height:844px;overflow:hidden;background:var(--ground);color:var(--amber);font-family:Figtree,sans-serif}
+.score{display:flex;justify-content:space-between;padding:22px 22px 0}
+.score div{text-align:center}
+.score small{display:block;font-weight:900;font-size:14px;letter-spacing:.08em;color:#8a7f72}
+.seg{font-family:"Archivo Black";font-size:64px;line-height:1;color:var(--red);text-shadow:0 0 18px rgba(255,59,31,.6)}
+.seg.g{color:var(--green);text-shadow:0 0 18px rgba(54,240,122,.5)}
+.clue{margin:20px 22px 0;border:3px solid var(--amber);border-radius:8px;padding:12px;text-align:center;font-family:"Archivo Black";font-size:34px;letter-spacing:.06em;text-shadow:0 0 12px rgba(255,176,0,.5)}
+.arc{position:relative;margin:26px 10px 0;height:300px}
+.poles{display:flex;justify-content:space-between;padding:0 22px;font-family:"Archivo Black";font-size:22px;color:#e9dccb}
+.lock{position:absolute;left:22px;right:22px;bottom:30px;height:84px;border-radius:12px;background:var(--red);color:#170705;font-family:"Archivo Black";font-size:32px;display:grid;place-items:center;box-shadow:0 0 26px rgba(255,59,31,.45)}
+</style></head><body>
+<div class="score"><div><small>LIME</small><div class="seg g">07</div></div><div><small>TO WIN</small><div class="seg" style="color:#3a302a;text-shadow:none">10</div></div><div><small>PLUM</small><div class="seg">05</div></div></div>
+<div class="clue">MONDAY</div>
+<div class="arc"><svg width="370" height="300" viewBox="0 0 370 300" id="s"></svg></div>
+<div class="poles"><span>WORST DAY</span><span>BEST DAY</span></div>
+<div class="lock">LOCK IT IN</div>
+<script>
+const s=document.getElementById('s');let h='';for(let i=0;i<=40;i++){const a=Math.PI-(i/40)*Math.PI,r1=120,r2=165,cx=185,cy=270;const x1=cx+r1*Math.cos(a),y1=cy-r1*Math.sin(a),x2=cx+r2*Math.cos(a),y2=cy-r2*Math.sin(a);const on=i<=13;h+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${on?'#ffb000':'#221d1a'}" stroke-width="7" stroke-linecap="round"/>`}s.innerHTML=h;
+</script>
+</body></html>

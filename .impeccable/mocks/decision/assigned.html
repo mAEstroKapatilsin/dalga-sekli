@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>Tuner sketch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Chivo+Mono:wght@500;800&family=Figtree:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--body:#e2402b;--body-deep:#b52a19;--face:#f6e7b8;--face-glow:#ffd98a;--ink:#1d1410;--chrome:#d9d4cc;--needle:#c8102e;--mint:#7fd8c3}
+*{box-sizing:border-box;margin:0}
+body{width:390px;height:844px;overflow:hidden;background:var(--body);color:var(--ink);font-family:Figtree,sans-serif;position:relative}
+/* bakelite body sheen */
+body::before{content:"";position:absolute;inset:0;background:linear-gradient(170deg,rgba(255,255,255,.18),transparent 30%,transparent 70%,rgba(0,0,0,.18))}
+.top{position:relative;padding:22px 20px 0;display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:"Bowlby One";font-size:24px;color:var(--face);letter-spacing:.02em;text-shadow:0 2px 0 var(--body-deep)}
+.turn{font-weight:800;font-size:14px;color:var(--face);background:var(--body-deep);padding:8px 12px;border-radius:999px}
+.grille{position:relative;margin:18px 20px 0;height:92px;border-radius:18px;background:radial-gradient(circle,#3a2a24 2.4px,transparent 2.8px) 0 0/11px 11px,var(--chrome);box-shadow:inset 0 3px 8px rgba(0,0,0,.35)}
+.clue{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.clue b{font-family:"Bowlby One";font-size:34px;color:var(--ink);background:var(--face);padding:4px 16px;border-radius:10px;box-shadow:0 6px 14px rgba(0,0,0,.3)}
+.window{position:relative;margin:22px 14px 0;height:330px;border-radius:26px;background:radial-gradient(ellipse at 50% 100%,var(--face-glow),var(--face) 60%);box-shadow:inset 0 0 0 6px var(--chrome),inset 0 10px 24px rgba(0,0,0,.25),0 10px 24px rgba(0,0,0,.25);overflow:hidden}
+.poles{position:absolute;top:22px;left:22px;right:22px;display:flex;justify-content:space-between;font-family:"Bowlby One";font-size:24px}
+.poles span:last-child{text-align:right}
+svg{position:absolute;left:0;bottom:0}
+.lock{position:absolute;left:20px;right:20px;bottom:120px;height:76px;border-radius:20px;background:var(--face);font-family:"Bowlby One";font-size:30px;display:grid;place-items:center;box-shadow:0 8px 0 #c9b37a,0 14px 22px rgba(0,0,0,.3)}
+.presets{position:absolute;left:20px;right:20px;bottom:26px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.presets div{height:64px;border-radius:10px 10px 14px 14px;background:var(--chrome);box-shadow:0 6px 0 #8f877c;display:grid;place-items:center;font-family:"Chivo Mono";font-weight:800;font-size:22px}
+.presets div.on{background:var(--mint);transform:translateY(4px);box-shadow:0 2px 0 #3e9a86}
+</style></head><body>
+<div class="top"><div class="brand">Dalga Şekli</div><div class="turn">Team Lime guessing</div></div>
+<div class="grille"><div class="clue"><b>"MONDAY"</b></div></div>
+<div class="window">
+  <div class="poles"><span>Worst<br>day</span><span>Best<br>day</span></div>
+  <svg width="362" height="260" viewBox="0 0 362 260">
+    <g stroke="#1d1410" stroke-width="3">
+      <!-- frequency scale ticks along arc -->
+      <path d="M31 240 A150 150 0 0 1 331 240" fill="none" stroke-width="4"/>
+    </g>
+    <g font-family="Chivo Mono" font-weight="800" font-size="22" fill="#1d1410" text-anchor="middle">
+      <text x="40" y="200">0</text><text x="92" y="118">25</text><text x="181" y="82">50</text><text x="270" y="118">75</text><text x="322" y="200">100</text>
+    </g>
+    <line x1="181" y1="240" x2="110" y2="110" stroke="#c8102e" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="181" cy="240" r="26" fill="#d9d4cc" stroke="#1d1410" stroke-width="4"/>
+  </svg>
+</div>
+<div class="lock">LOCK IT IN</div>
+<div class="presets"><div class="on">A 7</div><div>B 5</div><div>TO 10</div><div>MENU</div></div>
+</body></html>

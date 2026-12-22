@@ -1,0 +1,245 @@
+{
+  "title": "Choose the visual world for Dalga Şekli",
+  "question": "Pick the visual world. The Choose / Adopt button on a card is final, so use Details or expand to look first.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Candy Transistor Tuner",
+      "kicker": "THE ROLL",
+      "lineage": "1960s candy-coloured Bakelite transistor radios, played at party volume",
+      "thesis": "Every round is tuning in to one friend's frequency: the dial IS a radio dial.",
+      "palette": [
+        "#e2402b",
+        "#f6e7b8",
+        "#d9d4cc",
+        "#7fd8c3",
+        "#1d1410"
+      ],
+      "materials": [
+        "glossy Bakelite body",
+        "backlit cream dial glass",
+        "perforated chrome grille",
+        "push-button presets"
+      ],
+      "viewport": "The whole screen is the radio's body: chrome grille shows the clue, a big backlit dial window holds the spectrum and red needle, a chunky LOCK bar, piano-key presets for scores.",
+      "risk": "The pin said retro-arcade; this translates that brief into a radio's material at arcade loudness, and could read quaint if colour or type is set timidly.",
+      "raised": [
+        {
+          "from": "challenger-lowbrow",
+          "raise": "No neutral ground anywhere: every screen is fully lacquered in the radio body colour."
+        },
+        {
+          "from": "challenger-deco",
+          "raise": "Each pass-the-phone screen is a 'station change' threshold with its own arrival state."
+        },
+        {
+          "from": "challenger-algorave",
+          "raise": "What happens next is always shown before it happens: next player and next step are on screen."
+        },
+        {
+          "from": "challenger-jacquard",
+          "raise": "At the reveal, every guess is traceable to its player."
+        }
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html",
+      "htmlFrame": "390x844"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Pinball Backglass",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "1970s–80s bar pinball tables",
+      "thesis": "The game as a pinball table: backglass scoreboard on top, playfield dial below, flipper buttons as controls.",
+      "palette": [
+        "#141a4a",
+        "#ff2e88",
+        "#ffd23f",
+        "#1fc2ff",
+        "#cfd6e6"
+      ],
+      "materials": [
+        "painted backglass",
+        "flip-reel score counters",
+        "lit playfield inserts",
+        "chrome rails"
+      ],
+      "viewport": "Backglass with score reels at the top, a hot-pink clue plate, an arched playfield dial, two big flipper buttons at the thumbs.",
+      "risk": "It's the most familiar reading of 'retro-arcade', the place most runs would land.",
+      "html": ".impeccable/mocks/decision/model-pick.html",
+      "htmlFrame": "390x844"
+    },
+    {
+      "id": "challenger-segment",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-seven-segment-alarm-clock",
+      "label": "Seven-Segment Scoreboard",
+      "verdict": "competitive",
+      "lineage": "stadium scoreboards, bedside clocks, LED price signs",
+      "thesis": "One LED segment alphabet runs everything; the dial is an arc of lit and unlit cells.",
+      "palette": [
+        "#0d0c0b",
+        "#ff3b1f",
+        "#ffb000",
+        "#36f07a",
+        "#221d1a"
+      ],
+      "materials": [
+        "LED segments",
+        "ghost unlit cells",
+        "matte black ground"
+      ],
+      "viewport": "Big segment scores across the top, clue in an amber frame, the dial as a 41-cell LED arc, red LOCK bar.",
+      "case": "Fuses well: scoreboards read at bar distance, and the bar/arcade crowd recognises them. Loses on clarity because a stepped LED arc is a coarser dial than a needle.",
+      "risk": "Dark-only: it struggles in bright sunlight and can feel cold for a party.",
+      "html": ".impeccable/mocks/decision/challenger-segment.html",
+      "htmlFrame": "390x844"
+    },
+    {
+      "id": "challenger-deco",
+      "kind": "challenger",
+      "catalogId": "design-canon-deco-cinema-lobby",
+      "label": "Deco Cinema Lobby",
+      "verdict": "declined",
+      "lineage": "1930s picture palaces",
+      "thesis": "Staged arrival through marquee, lobby, and house.",
+      "palette": [
+        "#14110f",
+        "#c9a54c",
+        "#8c1c2b"
+      ],
+      "materials": [
+        "lacquered ebony",
+        "brass sunbursts"
+      ],
+      "viewport": "Lit-bulb marquee holding the clue, tiered caps poles, a gold sunburst fan as the dial, crimson stepped LOCK plaque, slim score footer.",
+      "case": "Fuses poorly: elegant, not party, and far from the retro-arcade brief.",
+      "risk": "Formal and slow for a bar game.",
+      "kept": "Staged thresholds: each hand-off screen is an arrival.",
+      "html": ".impeccable/mocks/decision/challenger-deco.html",
+      "htmlFrame": "390x844"
+    },
+    {
+      "id": "challenger-lowbrow",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-lowbrow-gallery-panel",
+      "label": "Lowbrow Gallery Panel",
+      "verdict": "declined",
+      "lineage": "hot-rod and tiki lowbrow painting",
+      "thesis": "A crowded lacquered tableau.",
+      "palette": [
+        "#1a1a1a",
+        "#ff5a1f",
+        "#25c4b4",
+        "#ffd400"
+      ],
+      "materials": [
+        "airbrushed lacquer",
+        "black outlines"
+      ],
+      "viewport": "Figures packed around the dial.",
+      "case": "Fuses poorly: a crowded panel fights the one-decision-per-screen rule.",
+      "risk": "Visual noise at the moment players need to focus.",
+      "kept": "Total material commitment: no unpainted area."
+    },
+    {
+      "id": "challenger-algorave",
+      "kind": "challenger",
+      "catalogId": "medium-native-algorave-source-floor",
+      "label": "Algorave Floor",
+      "verdict": "declined",
+      "lineage": "live-coded music nights",
+      "thesis": "The code buffer as the stage.",
+      "palette": [
+        "#050505",
+        "#39ff88",
+        "#ff3df2",
+        "#ffb000"
+      ],
+      "materials": [
+        "projected code",
+        "terminal type"
+      ],
+      "viewport": "A code buffer as the dial.",
+      "case": "Fuses poorly: friends at a bar don't recognise themselves in a terminal.",
+      "risk": "A costume of tooling.",
+      "kept": "The next change is visible before it happens."
+    },
+    {
+      "id": "challenger-provenance",
+      "kind": "challenger",
+      "catalogId": "exhibition-museum-curation-provenance-ribbon",
+      "label": "Provenance Ribbon",
+      "verdict": "declined",
+      "lineage": "museum custody records",
+      "thesis": "One ribbon through an object's life.",
+      "palette": [
+        "#e8dcc2",
+        "#b3242b",
+        "#8a8a8a"
+      ],
+      "materials": [
+        "archival buff",
+        "red silk"
+      ],
+      "viewport": "A ribbon threading the dial.",
+      "case": "Fuses poorly: archival and quiet, wrong register and audience.",
+      "risk": "Solemn at a party.",
+      "kept": "One continuous line through the game's history."
+    },
+    {
+      "id": "challenger-jacquard",
+      "kind": "challenger",
+      "catalogId": "textiles-weave-drape-fashion-jacquard-punched-brocade",
+      "label": "Jacquard Brocade",
+      "verdict": "declined",
+      "lineage": "punched-card looms",
+      "thesis": "Binary choices woven into a motif.",
+      "palette": [
+        "#101a3a",
+        "#d4a73a",
+        "#efe6cf"
+      ],
+      "materials": [
+        "midnight silk",
+        "gold weft"
+      ],
+      "viewport": "Woven rows as the dial.",
+      "case": "Fuses poorly: neither the arcade crowd's world nor clearer for the game.",
+      "risk": "Ornate and slow to read.",
+      "kept": "Every choice traceable to its maker."
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "code"
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The category standard",
+    "thesis": "The usual party-game app, executed impeccably.",
+    "palette": [
+      "#6d28d9",
+      "#db2777",
+      "#ffffff",
+      "#1f1147"
+    ],
+    "materials": [
+      "purple-pink gradient",
+      "rounded white cards",
+      "soft shadows"
+    ],
+    "viewport": "Score bar, a white card with clue and a pastel dial, a pill button.",
+    "risk": "Looks like every other party app by design.",
+    "html": ".impeccable/mocks/decision/canon.html",
+    "htmlFrame": "390x844"
+  },
+  "steer": true
+}

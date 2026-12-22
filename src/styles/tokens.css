@@ -1,0 +1,56 @@
+/* Dalga Şekli: pinball backglass tokens. One world, one ground. */
+:root {
+  /* Ground */
+  --glass: #141a4a;          /* backglass navy */
+  --glass-2: #2b0f5c;        /* violet-navy */
+  --glass-3: #25106b;        /* glow centre of the ground */
+  --field: #0e3a7a;          /* playfield centre */
+  --field-2: #091640;        /* playfield edge */
+  --ink: #0a0b1e;            /* digits and text on lit surfaces */
+
+  /* Lamps */
+  --hot: #ff2e88;            /* clue plate, main flipper */
+  --hot-deep: #b0105a;
+  --hot-skirt: #6e0838;
+  --hot-hi: #ff7ab5;
+  --lit: #ffd23f;            /* lit inserts, needle hub, secondary flipper */
+  --lit-deep: #c99a00;
+  --lit-skirt: #7a5c00;
+  --lit-hi: #fff19a;
+  --lane: #1fc2ff;           /* playfield lanes */
+  --lane-deep: #0a6fa3;
+
+  /* Metal and paper */
+  --chrome: #cfd6e6;
+  --chrome-dim: #8d97b3;
+  --chrome-dark: #5a6383;
+  --cream: #f4f1e6;          /* reel windows */
+  --text: #f4f1e6;           /* body text on ground */
+  --text-soft: #c4c9e4;      /* secondary text on navy, tinted from chrome */
+  --danger: #ff6b6b;
+
+  /* Glows (offset + blur, never zero-offset decoration on panels) */
+  --drop: 0 8px 18px rgba(3, 4, 20, 0.45);
+  --drop-sm: 0 4px 10px rgba(3, 4, 20, 0.4);
+  --rail: inset 0 0 0 4px var(--chrome), inset 0 0 0 6px rgba(10, 11, 30, 0.55);
+  --rail-thin: inset 0 0 0 3px var(--chrome), inset 0 0 0 5px rgba(10, 11, 30, 0.5);
+
+  /* Type */
+  --font-title: 'Bungee Inline', 'Bungee', system-ui, sans-serif;
+  --font-plate: 'Bungee', system-ui, sans-serif;
+  --font-body: 'Figtree', system-ui, sans-serif;
+
+  /* Rhythm */
+  --gutter: 16px;
+  --gap: 14px;
+  --radius-panel: 14px;
+  --radius-plate: 12px;
+  --tap: 48px;
+  --table-max: 430px;
+
+  /* Motion */
+  --snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: dark;
+}

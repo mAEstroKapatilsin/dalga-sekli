@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<title>Pinball sketch</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Inline&family=Figtree:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--glass:#141a4a;--glass-2:#25106b;--hot:#ff2e88;--lit:#ffd23f;--chrome:#cfd6e6;--lane:#1fc2ff;--ink:#0a0b1e}
+*{box-sizing:border-box;margin:0}
+body{width:390px;height:844px;overflow:hidden;background:radial-gradient(circle at 50% 20%,var(--glass-2),var(--glass) 65%);color:#fff;font-family:Figtree,sans-serif;position:relative}
+.backglass{margin:16px;border-radius:14px;padding:14px;background:linear-gradient(180deg,#2b0f5c,#141a4a);box-shadow:inset 0 0 0 4px var(--chrome),0 8px 18px rgba(0,0,0,.4)}
+.title{font-family:"Bungee Inline";font-size:30px;color:var(--lit);text-align:center;text-shadow:0 0 14px rgba(255,210,63,.55)}
+.reels{display:flex;gap:10px;justify-content:center;margin-top:10px}
+.reel{display:flex;gap:3px;align-items:center}
+.reel span{font-family:Bungee;font-size:26px;background:#f4f1e6;color:var(--ink);width:28px;text-align:center;border-radius:4px}
+.reel em{font-style:normal;font-weight:900;font-size:13px;margin-right:6px;color:var(--chrome)}
+.clue{margin:14px 16px 0;text-align:center;font-family:Bungee;font-size:36px;color:#fff;background:var(--hot);border-radius:12px;padding:10px;box-shadow:0 0 24px rgba(255,46,136,.5)}
+.field{position:relative;margin:16px 16px 0;height:330px;border-radius:180px 180px 20px 20px;background:radial-gradient(circle at 50% 100%,#0e3a7a,#091640 70%);box-shadow:inset 0 0 0 5px var(--chrome);overflow:hidden}
+.poles{position:absolute;bottom:18px;left:18px;right:18px;display:flex;justify-content:space-between;font-family:Bungee;font-size:22px;color:var(--lit)}
+svg{position:absolute;inset:0}
+.flippers{position:absolute;left:16px;right:16px;bottom:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.flippers div{height:110px;border-radius:999px;background:radial-gradient(circle at 40% 35%,#ff7ab5,var(--hot) 60%,#b0105a);display:grid;place-items:center;font-family:Bungee;font-size:26px;box-shadow:0 8px 0 #7a0a3f,0 14px 20px rgba(0,0,0,.4)}
+.flippers div:last-child{background:radial-gradient(circle at 40% 35%,#fff19a,var(--lit) 60%,#c99a00);color:var(--ink);box-shadow:0 8px 0 #8a6a00,0 14px 20px rgba(0,0,0,.4)}
+</style></head><body>
+<div class="backglass"><div class="title">DALGA ŞEKLİ</div>
+<div class="reels"><div class="reel"><em>LIME</em><span>0</span><span>7</span></div><div class="reel"><em>PLUM</em><span>0</span><span>5</span></div></div></div>
+<div class="clue">"MONDAY"</div>
+<div class="field">
+<svg viewBox="0 0 358 330"><g fill="none" stroke-width="22" stroke-linecap="round">
+<path d="M40 300 A140 140 0 0 1 318 300" stroke="#1fc2ff" opacity=".25"/>
+</g>
+<g fill="#ffd23f"><circle cx="70" cy="200" r="9"/><circle cx="110" cy="130" r="9"/><circle cx="179" cy="102" r="9"/><circle cx="248" cy="130" r="9"/><circle cx="288" cy="200" r="9"/></g>
+<line x1="179" y1="300" x2="110" y2="150" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<circle cx="179" cy="300" r="22" fill="#cfd6e6"/></svg>
+<div class="poles"><span>WORST DAY</span><span>BEST DAY</span></div>
+</div>
+<div class="flippers"><div>NUDGE</div><div>LOCK</div></div>
+</body></html>

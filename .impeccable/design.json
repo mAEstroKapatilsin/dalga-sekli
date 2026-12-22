@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "title": "Design System: Dalga Şekli",
+  "extensions": {
+    "colorMeta": {
+      "backglass-navy": { "role": "neutral", "displayName": "Backglass Navy", "canonical": "#141a4a", "tonalRamp": ["#05071a", "#0a0b1e", "#0a0f33", "#141a4a", "#25106b", "#3d4378", "#8d97b3", "#cfd6e6"] },
+      "violet-navy": { "role": "neutral", "displayName": "Violet Navy", "canonical": "#2b0f5c", "tonalRamp": ["#120526", "#1d1560", "#2b0f5c", "#33137a", "#3d1789", "#4a3a8a", "#8c78c4", "#d9d0f0"] },
+      "ground-glow": { "role": "neutral", "displayName": "Ground Glow", "canonical": "#25106b" },
+      "playfield-blue": { "role": "neutral", "displayName": "Playfield Blue", "canonical": "#0e3a7a", "tonalRamp": ["#050c26", "#091640", "#0c285d", "#0e3a7a", "#2a5a9a", "#5a84ba", "#9db6d8", "#dbe5f2"] },
+      "playfield-edge": { "role": "neutral", "displayName": "Playfield Edge", "canonical": "#091640" },
+      "well": { "role": "neutral", "displayName": "Well", "canonical": "#0a0f33" },
+      "ink": { "role": "neutral", "displayName": "Reel Ink", "canonical": "#0a0b1e" },
+      "hot-pink": { "role": "primary", "displayName": "Hot Pink", "canonical": "#ff2e88", "tonalRamp": ["#3a0219", "#6e0838", "#b0105a", "#cc0f65", "#dc1570", "#ff2e88", "#ff7ab5", "#ffd6e8"] },
+      "hot-pink-deep": { "role": "primary", "displayName": "Hot Pink Deep", "canonical": "#b0105a" },
+      "hot-pink-skirt": { "role": "primary", "displayName": "Hot Pink Skirt", "canonical": "#6e0838" },
+      "hot-pink-hi": { "role": "primary", "displayName": "Hot Pink Highlight", "canonical": "#ff7ab5" },
+      "plate-pink": { "role": "primary", "displayName": "Plate Pink", "canonical": "#dc1570" },
+      "lamp-yellow": { "role": "secondary", "displayName": "Lamp Yellow", "canonical": "#ffd23f", "tonalRamp": ["#2a1f00", "#4b3c12", "#7a5c00", "#9a7a18", "#c99a00", "#ffd23f", "#fff19a", "#fffbe0"] },
+      "lamp-yellow-deep": { "role": "secondary", "displayName": "Lamp Yellow Deep", "canonical": "#c99a00" },
+      "lamp-yellow-skirt": { "role": "secondary", "displayName": "Lamp Yellow Skirt", "canonical": "#7a5c00" },
+      "lamp-yellow-hi": { "role": "secondary", "displayName": "Lamp Yellow Highlight", "canonical": "#fff19a" },
+      "lane-cyan": { "role": "tertiary", "displayName": "Lane Cyan", "canonical": "#1fc2ff", "tonalRamp": ["#02202e", "#05415f", "#0a6fa3", "#1499d4", "#1fc2ff", "#34c9ff", "#6fd8ff", "#d6f3ff"] },
+      "lane-cyan-deep": { "role": "tertiary", "displayName": "Lane Cyan Deep", "canonical": "#0a6fa3" },
+      "chrome": { "role": "neutral", "displayName": "Rail Chrome", "canonical": "#cfd6e6", "tonalRamp": ["#1e2236", "#3a415c", "#5a6383", "#737d9b", "#8d97b3", "#aeb6cc", "#cfd6e6", "#eef1f7"] },
+      "chrome-dim": { "role": "neutral", "displayName": "Chrome Dim", "canonical": "#8d97b3" },
+      "chrome-dark": { "role": "neutral", "displayName": "Chrome Dark", "canonical": "#5a6383" },
+      "reel-cream": { "role": "neutral", "displayName": "Reel Cream", "canonical": "#f4f1e6" },
+      "text-soft": { "role": "neutral", "displayName": "Soft Chrome Text", "canonical": "#c4c9e4" },
+      "danger": { "role": "neutral", "displayName": "Tilt Red", "canonical": "#ff6b6b" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Backglass Display", "purpose": "Backglass titles and marquee names; always Lamp Yellow with a lamp glow. Caps only." },
+      "headline": { "displayName": "Plate", "purpose": "Clue plate titles, flipper labels, card poles, points, reel digits." },
+      "title": { "displayName": "Panel Title", "purpose": "Panel titles, how-to heads, dial pole labels." },
+      "body": { "displayName": "Body", "purpose": "Running text on navy; prose capped at 65ch." },
+      "body-strong": { "displayName": "Body Strong", "purpose": "Names, toggle labels, rail button labels, hand-off line." },
+      "label": { "displayName": "Reel Name Plate", "purpose": "Uppercase name plate beside each score reel; nowhere else." }
+    },
+    "shadows": [
+      { "name": "rail", "value": "inset 0 0 0 4px var(--chrome), inset 0 0 0 6px rgba(10, 11, 30, 0.55)", "purpose": "Chrome rail framing backglass, panels, marquee and pick cards." },
+      { "name": "rail-thin", "value": "inset 0 0 0 3px var(--chrome), inset 0 0 0 5px rgba(10, 11, 30, 0.5)", "purpose": "Thinner rail for plates, rail buttons and mode notes." },
+      { "name": "drop", "value": "0 8px 18px rgba(3, 4, 20, 0.45)", "purpose": "Soft cast under railed panels." },
+      { "name": "drop-sm", "value": "0 4px 10px rgba(3, 4, 20, 0.4)", "purpose": "Smaller cast under panels and rail buttons." },
+      { "name": "flipper-skirt", "value": "0 12px 20px rgba(3, 4, 20, 0.45)", "purpose": "Cast under the solid skirt a flipper cap rests on." },
+      { "name": "plate-bloom", "value": "0 8px 20px rgba(212, 18, 106, 0.35)", "purpose": "Pink lamp bloom under the clue plate (cyan for the lane plate)." },
+      { "name": "lamp-text-glow", "value": "0 2px 14px rgba(255, 210, 63, 0.5)", "purpose": "Text glow on yellow backglass titles." },
+      { "name": "cabinet", "value": "0 0 0 6px var(--chrome), 0 0 0 9px var(--ink), 0 30px 60px rgba(3, 4, 20, 0.6)", "purpose": "Desktop (>=600px) cabinet frame around the table column." }
+    ],
+    "motion": [
+      { "name": "snap", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Mechanical return: flipper caps (180ms), reels (720ms), toggle lamp (200ms)." },
+      { "name": "out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Lamp fades, cover doors (560ms), band flash (520ms), results rise (380ms)." },
+      { "name": "press", "value": "40ms", "purpose": "Press-down travel duration for flipper and resume caps." },
+      { "name": "reel-digit-lag", "value": "140ms", "purpose": "Per-digit stagger so reels roll digit by digit." },
+      { "name": "insert-chase", "value": "1.6s steps(1) infinite, 70ms per insert", "purpose": "Attract-mode chase across the playfield inserts." },
+      { "name": "marquee-bulbs", "value": "760ms steps(1) infinite", "purpose": "Lit bulbs step around the hand-off marquee." },
+      { "name": "reveal-stages", "value": "450ms / 850ms / 1250ms / 1800ms", "purpose": "Cover open + 2s band, 3s band, bullseye band, reels roll and points show." },
+      { "name": "reduced", "value": "animation: none; transition: none", "purpose": "prefers-reduced-motion or in-app setting: instant swaps everywhere." }
+    ],
+    "breakpoints": [
+      { "name": "cabinet", "value": "600px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hot Flipper",
+      "kind": "button",
+      "refersTo": "flipper-hot",
+      "description": "The one main action per screen; cap sinks onto its skirt and snaps back.",
+      "html": "<button class=\"ds-flipper\"><span class=\"ds-flipper-cap\"><span class=\"ds-flipper-label\">LOCK</span></span></button>",
+      "css": ".ds-flipper { position: relative; display: block; width: 180px; height: 106px; padding: 0 0 9px; border: 0; border-radius: 999px; background: none; color: #fff; cursor: pointer; } .ds-flipper::before { content: ''; position: absolute; inset: 9px 0 0 0; border-radius: 999px; background: linear-gradient(180deg, var(--hot-deep, #b0105a), var(--hot-skirt, #6e0838)); box-shadow: 0 12px 20px rgba(3,4,20,.45); } .ds-flipper-cap { position: relative; display: flex; align-items: center; justify-content: center; height: 100%; padding: 0 14px; border-radius: 999px; background: radial-gradient(circle at 40% 30%, var(--hot-hi, #ff7ab5), var(--hot, #ff2e88) 52%, var(--hot-deep, #b0105a)); box-shadow: inset 0 2px 1px rgba(255,255,255,.35), inset 0 -5px 8px rgba(110,8,56,.35); transition: transform 180ms cubic-bezier(0.22,1,0.36,1); } .ds-flipper:active .ds-flipper-cap { transform: translateY(7px); transition-duration: 40ms; } .ds-flipper:focus-visible { outline: 3px solid var(--lit, #ffd23f); outline-offset: 4px; } .ds-flipper-label { font-family: 'Bungee', system-ui, sans-serif; font-size: 22px; line-height: 1.05; text-shadow: 0 2px 3px rgba(110,8,56,.55); }"
+    },
+    {
+      "name": "Lit Flipper",
+      "kind": "button",
+      "refersTo": "flipper-lit",
+      "description": "Secondary flipper (Nudge, alternate choice) in lamp yellow with ink text.",
+      "html": "<button class=\"ds-flipper-lit\"><span class=\"ds-flipper-lit-cap\"><span class=\"ds-flipper-lit-label\">NUDGE</span></span></button>",
+      "css": ".ds-flipper-lit { position: relative; display: block; width: 180px; height: 106px; padding: 0 0 9px; border: 0; border-radius: 999px; background: none; color: var(--ink, #0a0b1e); cursor: pointer; } .ds-flipper-lit::before { content: ''; position: absolute; inset: 9px 0 0 0; border-radius: 999px; background: linear-gradient(180deg, var(--lit-deep, #c99a00), var(--lit-skirt, #7a5c00)); box-shadow: 0 12px 20px rgba(3,4,20,.45); } .ds-flipper-lit-cap { position: relative; display: flex; align-items: center; justify-content: center; height: 100%; border-radius: 999px; background: radial-gradient(circle at 40% 30%, var(--lit-hi, #fff19a), var(--lit, #ffd23f) 55%, var(--lit-deep, #c99a00)); box-shadow: inset 0 2px 1px rgba(255,255,255,.5), inset 0 -5px 8px rgba(122,92,0,.35); transition: transform 180ms cubic-bezier(0.22,1,0.36,1); } .ds-flipper-lit:active .ds-flipper-lit-cap { transform: translateY(7px); transition-duration: 40ms; } .ds-flipper-lit:focus-visible { outline: 3px solid var(--lit, #ffd23f); outline-offset: 4px; } .ds-flipper-lit-label { font-family: 'Bungee', system-ui, sans-serif; font-size: 22px; }"
+    },
+    {
+      "name": "Rail Button",
+      "kind": "button",
+      "refersTo": "rail-button",
+      "description": "Full-width chrome-railed menu and secondary action with a yellow leading icon.",
+      "html": "<button class=\"ds-rail-btn\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 18l-6-6 6-6\"/></svg><span>Back</span></button>",
+      "css": ".ds-rail-btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 280px; min-height: 56px; padding: 8px 16px; border: 0; border-radius: 12px; background: linear-gradient(180deg, #33137a, #1d1560); box-shadow: inset 0 0 0 3px var(--chrome, #cfd6e6), inset 0 0 0 5px rgba(10,11,30,.5), 0 4px 10px rgba(3,4,20,.4); color: var(--text, #f4f1e6); font-family: 'Figtree', system-ui, sans-serif; font-weight: 800; font-size: 17px; cursor: pointer; transition: transform 120ms cubic-bezier(0.22,1,0.36,1); } .ds-rail-btn:hover { background: linear-gradient(180deg, #3d1a8c, #251a72); } .ds-rail-btn:active { transform: translateY(2px); } .ds-rail-btn:focus-visible { outline: 3px solid var(--lit, #ffd23f); outline-offset: 3px; } .ds-rail-btn svg { color: var(--lit, #ffd23f); }"
+    },
+    {
+      "name": "Backglass with Reels",
+      "kind": "custom",
+      "refersTo": "backglass",
+      "description": "Cabinet header on every screen: lamp-yellow title and cream score reels with navy digits.",
+      "html": "<header class=\"ds-backglass\"><h1 class=\"ds-backglass-title\">DALGA ŞEKLİ</h1><ul class=\"ds-reels\"><li class=\"ds-reel is-active\"><span class=\"ds-reel-name\" style=\"color:#1fc2ff\">LIME</span><span class=\"ds-reel-window\">0</span><span class=\"ds-reel-window\">5</span></li><li class=\"ds-reel\"><span class=\"ds-reel-name\" style=\"color:#ffd23f\">PLUM</span><span class=\"ds-reel-window\">0</span><span class=\"ds-reel-window\">4</span></li></ul></header>",
+      "css": ".ds-backglass { width: 360px; border-radius: 14px; padding: 14px 14px 16px; background: linear-gradient(180deg, var(--glass-2, #2b0f5c), var(--glass, #141a4a)); box-shadow: inset 0 0 0 4px var(--chrome, #cfd6e6), inset 0 0 0 6px rgba(10,11,30,.55), 0 8px 18px rgba(3,4,20,.45); } .ds-backglass-title { margin: 0; font-family: 'Bungee Inline', 'Bungee', system-ui, sans-serif; font-weight: 400; font-size: 30px; line-height: 1.1; color: var(--lit, #ffd23f); text-align: center; text-shadow: 0 2px 14px rgba(255,210,63,.5); } .ds-reels { display: flex; justify-content: center; gap: 8px 16px; margin: 8px 0 0; padding: 0; list-style: none; } .ds-reel { display: flex; align-items: center; gap: 3px; } .ds-reel-name { margin-right: 4px; font-family: 'Figtree', system-ui, sans-serif; font-weight: 900; font-size: 13px; letter-spacing: .04em; padding-bottom: 2px; border-bottom: 3px solid transparent; } .ds-reel.is-active .ds-reel-name { border-bottom-color: currentColor; } .ds-reel-window { display: block; width: 28px; height: 36px; line-height: 36px; text-align: center; border-radius: 4px; background: linear-gradient(180deg, #d9d4c2, var(--cream, #f4f1e6) 22%, var(--cream, #f4f1e6) 78%, #d9d4c2); box-shadow: 0 0 0 2px var(--chrome-dark, #5a6383), inset 0 2px 4px rgba(10,11,30,.35); font-family: 'Bungee', system-ui, sans-serif; font-size: 25px; color: var(--ink, #0a0b1e); }"
+    },
+    {
+      "name": "Clue Plate",
+      "kind": "card",
+      "refersTo": "plate",
+      "description": "Full-width instruction slab; deep pink with white Bungee, lane-cyan variant with ink.",
+      "html": "<div class=\"ds-plate\"><p class=\"ds-plate-title\">LIME, GUESS</p><p class=\"ds-plate-sub\">Clue from Ada. Talk it over, drag the needle, then lock it.</p></div>",
+      "css": ".ds-plate { width: 360px; border-radius: 12px; padding: 10px 14px 11px; text-align: center; background: linear-gradient(180deg, #dc1570, #cc0f65); box-shadow: inset 0 0 0 3px var(--chrome, #cfd6e6), inset 0 0 0 5px rgba(10,11,30,.5), 0 8px 20px rgba(212,18,106,.35); } .ds-plate-title { margin: 0; font-family: 'Bungee', system-ui, sans-serif; font-size: 24px; line-height: 1.1; color: #fff; } .ds-plate-sub { margin: 4px 0 0; font-family: 'Figtree', system-ui, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.3; color: #fff; }"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Railed content container with a Bungee panel title in the accent color.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Next up</h2><p class=\"ds-panel-line\">Pass the phone to Ada.</p><p class=\"ds-panel-note\">Only Ada looks: the secret target is next.</p></section>",
+      "css": ".ds-panel { width: 360px; border-radius: 14px; padding: 16px; background: linear-gradient(180deg, rgba(43,15,92,.92), rgba(20,26,74,.96)); box-shadow: inset 0 0 0 4px var(--chrome, #cfd6e6), inset 0 0 0 6px rgba(10,11,30,.55), 0 4px 10px rgba(3,4,20,.4); color: var(--text, #f4f1e6); font-family: 'Figtree', system-ui, sans-serif; } .ds-panel-title { margin: 0 0 10px; font-family: 'Bungee', system-ui, sans-serif; font-weight: 400; font-size: 16px; color: var(--lit, #ffd23f); } .ds-panel-line { margin: 0; font-weight: 800; font-size: 20px; line-height: 1.25; } .ds-panel-note { margin: 6px 0 0; color: var(--text-soft, #c4c9e4); font-size: 16px; }"
+    },
+    {
+      "name": "Marquee",
+      "kind": "custom",
+      "refersTo": "marquee",
+      "description": "Hand-off attract frame: the next player's name in lights with chasing bulbs.",
+      "html": "<div class=\"ds-marquee\"><svg class=\"ds-marquee-bulbs\" aria-hidden=\"true\" preserveAspectRatio=\"none\"><rect class=\"ds-bulbs-dim\"/><rect class=\"ds-bulbs-lit\"/></svg><p class=\"ds-marquee-name\">ADA</p></div>",
+      "css": ".ds-marquee { position: relative; display: grid; place-items: center; width: 360px; min-height: 190px; padding: 38px 30px; border-radius: 26px; background: radial-gradient(circle at 50% 40%, #3d1789, #1a0f4a 78%); box-shadow: inset 0 0 0 4px var(--chrome, #cfd6e6), inset 0 0 0 6px rgba(10,11,30,.55), 0 8px 18px rgba(3,4,20,.45); text-align: center; } .ds-marquee-bulbs { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; } .ds-marquee-bulbs rect { x: 16px; y: 16px; width: calc(100% - 32px); height: calc(100% - 32px); rx: 14px; fill: none; stroke-width: 8; stroke-linecap: round; } .ds-bulbs-dim { stroke: #6b5418; stroke-dasharray: 0 20; } .ds-bulbs-lit { stroke: var(--lit, #ffd23f); stroke-dasharray: 0 40; filter: drop-shadow(0 1px 4px rgba(255,210,63,.9)); animation: ds-bulbs 760ms steps(1) infinite; } @keyframes ds-bulbs { 50% { stroke-dashoffset: -20; } } .ds-marquee-name { position: relative; margin: 0; font-family: 'Bungee Inline', 'Bungee', system-ui, sans-serif; font-size: 56px; line-height: 1.05; color: var(--lit, #ffd23f); text-shadow: 0 3px 18px rgba(255,210,63,.55); } @media (prefers-reduced-motion: reduce) { .ds-bulbs-lit { animation: none; } }"
+    },
+    {
+      "name": "Field Input",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "Recessed well input; focus swaps the chrome-dark ring for a yellow one.",
+      "html": "<input class=\"ds-field\" placeholder=\"Add a player\" />",
+      "css": ".ds-field { display: block; width: 280px; height: 52px; padding: 0 14px; border: 0; border-radius: 10px; background: #0a0f33; box-shadow: inset 0 0 0 2px var(--chrome-dark, #5a6383); color: var(--text, #f4f1e6); caret-color: var(--hot, #ff2e88); font-family: 'Figtree', system-ui, sans-serif; font-weight: 700; font-size: 18px; } .ds-field::placeholder { color: #9aa2c4; } .ds-field:focus, .ds-field:focus-visible { outline: none; box-shadow: inset 0 0 0 3px var(--lit, #ffd23f); }"
+    },
+    {
+      "name": "Lamp Toggle",
+      "kind": "custom",
+      "refersTo": "toggle-track",
+      "description": "Switch whose knob is a lamp: chrome-dark off, lit yellow with glow when on.",
+      "html": "<label class=\"ds-toggle\"><span class=\"ds-toggle-label\">Haptics</span><input type=\"checkbox\" role=\"switch\" checked /><span class=\"ds-toggle-track\" aria-hidden=\"true\"><span class=\"ds-toggle-lamp\"></span></span></label>",
+      "css": ".ds-toggle { position: relative; display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 14px; width: 300px; min-height: 68px; color: var(--text, #f4f1e6); font-family: 'Figtree', system-ui, sans-serif; cursor: pointer; } .ds-toggle-label { font-weight: 800; font-size: 18px; } .ds-toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; } .ds-toggle-track { position: relative; width: 62px; height: 36px; border-radius: 999px; background: #0a0f33; box-shadow: inset 0 0 0 2px var(--chrome-dark, #5a6383); transition: background-color 160ms ease-out; } .ds-toggle-lamp { position: absolute; top: 5px; left: 5px; width: 26px; height: 26px; border-radius: 50%; background: var(--chrome-dark, #5a6383); transition: transform 200ms cubic-bezier(0.22,1,0.36,1), background-color 160ms ease-out; } .ds-toggle input:checked + .ds-toggle-track { background: rgba(255,210,63,.2); box-shadow: inset 0 0 0 2px var(--lit, #ffd23f); } .ds-toggle input:checked + .ds-toggle-track .ds-toggle-lamp { transform: translateX(26px); background: var(--lit, #ffd23f); box-shadow: 0 1px 8px rgba(255,210,63,.8); } .ds-toggle input:focus-visible + .ds-toggle-track { outline: 3px solid var(--lit, #ffd23f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Segment Choice",
+      "kind": "chip",
+      "refersTo": "segment",
+      "description": "Radio tile in a recessed well; the selected tile lights solid yellow.",
+      "html": "<div class=\"ds-segments\"><label class=\"ds-segment\"><span class=\"ds-segment-num\">10</span><span class=\"ds-segment-unit\">points</span></label><label class=\"ds-segment is-on\"><span class=\"ds-segment-num\">15</span><span class=\"ds-segment-unit\">points</span></label><label class=\"ds-segment\"><span class=\"ds-segment-num\">20</span><span class=\"ds-segment-unit\">points</span></label></div>",
+      "css": ".ds-segments { display: grid; grid-template-columns: repeat(3, 96px); gap: 8px; } .ds-segment { display: grid; justify-items: center; align-content: center; min-height: 64px; border-radius: 12px; background: #0a0f33; box-shadow: inset 0 0 0 2px var(--chrome-dark, #5a6383); cursor: pointer; transition: background-color 120ms ease-out; } .ds-segment:hover { box-shadow: inset 0 0 0 2px var(--chrome-dim, #8d97b3); } .ds-segment-num { font-family: 'Bungee', system-ui, sans-serif; font-size: 24px; line-height: 1; color: var(--chrome, #cfd6e6); } .ds-segment-unit { font-family: 'Figtree', system-ui, sans-serif; font-size: 13px; font-weight: 700; color: var(--text-soft, #c4c9e4); } .ds-segment.is-on { background: var(--lit, #ffd23f); box-shadow: inset 0 0 0 3px var(--chrome, #cfd6e6); } .ds-segment.is-on .ds-segment-num, .ds-segment.is-on .ds-segment-unit { color: var(--ink, #0a0b1e); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Bar Pinball Table",
+    "overview": "The phone is a pinball cabinet seen from the player's spot. A backglass at the top keeps the score on cream mechanical reels. Under it the playfield, an arched dial under a chrome rail, is the instrument the game is played on. Flipper buttons sit at thumb height. Every screen is the same cabinet with different lamps lit, so a group passing one phone around a dim bar always knows where to look: title and score up top, one instruction on a plate, one big physical button at the bottom.\n\nDensity is low and the type is large. One phone-width column (max 430px) holds one decision per screen. Color comes from lamps on a dark navy ground. Hot pink means the main action. Lamp yellow means lit, selected, or scoring. Lane cyan means the playfield and the left pole. Chrome rails mark the edges of things. Depth comes from the hardware: inset chrome rails, a sunken playfield, and buttons that sit on a solid skirt and drop into it when pressed.\n\nMotion is quick, mechanical and driven by lamps. Inserts chase, reels roll one digit at a time, flippers snap. Each round gets one orchestrated reveal. Reduced motion turns every animation into an instant swap.",
+    "keyCharacteristics": [
+      "One dark navy ground. Every panel sits inside a chrome rail.",
+      "Three lamp colors, each with one job: pink is the action, yellow is lit or scoring, cyan is the lane.",
+      "Bungee caps for everything engraved or lit. Figtree for everything you read.",
+      "Physical buttons with a skirt underneath. They sink on press and snap back.",
+      "One phone-width column. On desktop it becomes a railed cabinet on a dotted backdrop."
+    ],
+    "rules": [
+      { "name": "The Lamp Has A Job Rule", "body": "Pink is the one action. Yellow is lit, selected or scoring. Cyan is the lane. Never use a lamp color as decoration.", "section": "colors" },
+      { "name": "The Lit Means Ink Rule", "body": "Text on yellow, cyan or cream is Ink (#0a0b1e). Text on pink is white. Text on navy is Reel Cream.", "section": "colors" },
+      { "name": "The Bungee Is Caps Rule", "body": "Bungee only draws capitals. Display strings go through uppercase mapping with a Turkish dotted İ (the app name renders as DALGA ŞEKLİ). Never set Bungee on running sentences.", "section": "typography" },
+      { "name": "The Tabular Table Rule", "body": "The table column sets `tabular-nums`, so scores and counts never shift sideways.", "section": "typography" },
+      { "name": "The Every Panel Has A Rail Rule", "body": "Every panel, plate, card and the playfield gets a chrome rail. The only things without one are the flippers, which sit on their skirts.", "section": "elevation" },
+      { "name": "The Press Is Travel Rule", "body": "Pressed buttons move down (flipper cap 7px, Resume 5px, rail button 2px, icon button 1px). They do not change color or show a ripple.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** put every panel inside a chrome rail (`--rail` or `--rail-thin`) on the navy ground.",
+      "**Do** keep one hot-pink flipper per screen as the action, at thumb height in the bottom flipper row.",
+      "**Do** use Lamp Yellow for whatever is lit, selected or scoring, and set Ink text on it.",
+      "**Do** make presses physical: the cap travels down in 40ms and snaps back on `cubic-bezier(0.22, 1, 0.36, 1)`.",
+      "**Do** run hand-offs as a backglass attract screen with the name in marquee lights.",
+      "**Do** honor reduced motion (system setting or the in-app toggle) with instant swaps.",
+      "**Do** pair every seat color with its shape and letter label."
+    ],
+    "donts": [
+      "**Don't** put a panel straight on bare ground without a rail. Flippers on their skirts are the only exception.",
+      "**Don't** set white text on Hot Pink (#ff2e88) at plate size. Use Plate Pink for any pink slab that carries white text.",
+      "**Don't** set sentences in Bungee, or Bungee in lowercase.",
+      "**Don't** use the purple-gradient party-app look with white rounded cards. This world has no white surfaces.",
+      "**Don't** use color alone to tell players or teams apart."
+    ]
+  }
+}
