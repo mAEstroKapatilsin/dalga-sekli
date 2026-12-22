@@ -1,5 +1,7 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { loadSettings, saveSettings, type Settings } from '../game';
+import { audioContext } from './audio';
+import { setMusic, startMusic } from './music';
 
 interface Feedback {
   /** One short detent tick (needle passing an insert). */
@@ -35,25 +37,10 @@ function useSystemReducedMotion(): boolean {
   return match;
 }
 
-/* ---------- Sound: tiny synthesized blips, no audio files ---------- */
-
-let audio: AudioContext | null = null;
-function ctx(): AudioContext | null {
-  try {
-    if (!audio) {
-      const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-      if (!AC) return null;
-      audio = new AC();
-    }
-    if (audio.state === 'suspended') void audio.resume();
-    return audio;
-  } catch {
-    return null;
-  }
-}
+/* ---------- Sound effects: tiny synthesized blips, no audio files ---------- */
 
 function blip(freq: number, dur: number, type: OscillatorType, gain: number, delay = 0) {
-  const ac = ctx();
+  const ac = audioContext();
   if (!ac) return;
   try {
     const t = ac.currentTime + delay;
@@ -89,12 +76,19 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     document.documentElement.dataset.motion = reduced ? 'reduced' : 'full';
   }, [reduced]);
 
+  const current = useRef(settings);
+  useEffect(() => {
+    startMusic();
+    setMusic(current.current.music, current.current.musicVolume);
+  }, []);
+
   const update = useCallback((patch: Partial<Settings>) => {
-    setSettings((prev) => {
-      const next = { ...prev, ...patch };
-      saveSettings(next);
-      return next;
-    });
+    const next = { ...current.current, ...patch };
+    current.current = next;
+    saveSettings(next);
+    // Applied here, inside the tap, so iOS allows the music to start.
+    if ('music' in patch || 'musicVolume' in patch) setMusic(next.music, next.musicVolume);
+    setSettings(next);
   }, []);
 
   const fx = useMemo<Feedback>(

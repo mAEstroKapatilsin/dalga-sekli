@@ -118,6 +118,39 @@ export function Table({ children, className, label }: { children: ReactNode; cla
   );
 }
 
+/** A lamp-lit slider row, in the same rhythm as Toggle. Value 0–1. */
+export function Slider({
+  label,
+  value,
+  onChange,
+  disabled,
+}: {
+  label: string;
+  value: number;
+  onChange: (v: number) => void;
+  disabled?: boolean;
+}) {
+  const pct = Math.round(value * 100);
+  return (
+    <label className={`slider${disabled ? ' is-off' : ''}`}>
+      <span className="slider-head">
+        <span className="toggle-label">{label}</span>
+        <span className="slider-value">{disabled ? 'Off' : `${pct}%`}</span>
+      </span>
+      <input
+        type="range"
+        min={0}
+        max={100}
+        step={5}
+        value={pct}
+        disabled={disabled}
+        style={{ ['--fill' as string]: `${pct}%` }}
+        onChange={(e) => onChange(Number(e.target.value) / 100)}
+      />
+    </label>
+  );
+}
+
 export function Toggle({
   label,
   hint,

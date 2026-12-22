@@ -93,9 +93,12 @@ export interface Settings {
   sound: boolean;
   /** User override; the UI should also respect prefers-reduced-motion. */
   reducedMotion: boolean;
+  /** Background music on/off, and its volume from 0 to 1. */
+  music: boolean;
+  musicVolume: number;
 }
 
-export const DEFAULT_SETTINGS: Settings = { haptics: true, sound: true, reducedMotion: false };
+export const DEFAULT_SETTINGS: Settings = { haptics: true, sound: true, reducedMotion: false, music: true, musicVolume: 0.5 };
 
 export function loadSettings(storage: KeyValueStorage | null = defaultStorage()): Settings {
   if (!storage) return { ...DEFAULT_SETTINGS };
@@ -109,6 +112,9 @@ export function loadSettings(storage: KeyValueStorage | null = defaultStorage())
       haptics: typeof s.haptics === 'boolean' ? s.haptics : DEFAULT_SETTINGS.haptics,
       sound: typeof s.sound === 'boolean' ? s.sound : DEFAULT_SETTINGS.sound,
       reducedMotion: typeof s.reducedMotion === 'boolean' ? s.reducedMotion : DEFAULT_SETTINGS.reducedMotion,
+      music: typeof s.music === 'boolean' ? s.music : DEFAULT_SETTINGS.music,
+      musicVolume:
+        typeof s.musicVolume === 'number' && s.musicVolume >= 0 && s.musicVolume <= 1 ? s.musicVolume : DEFAULT_SETTINGS.musicVolume,
     };
   } catch {
     return { ...DEFAULT_SETTINGS };

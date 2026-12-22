@@ -1498,6 +1498,87 @@ strong {
   background: var(--lit);
   box-shadow: 0 1px 8px rgba(255, 210, 63, 0.8);
 }
+.slider {
+  display: grid;
+  gap: 10px;
+  padding: 12px 0 16px;
+  border-bottom: 1px solid rgba(207, 214, 230, 0.16);
+}
+.slider-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.slider-value {
+  font-family: var(--font-plate);
+  color: var(--lit);
+  font-size: 16px;
+}
+.slider.is-off .slider-value,
+.slider.is-off .toggle-label {
+  color: var(--text-soft);
+}
+.slider input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.slider input:disabled {
+  cursor: default;
+}
+.slider input::-webkit-slider-runnable-track {
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(to right, rgba(255, 210, 63, 0.55) var(--fill), #0a0f33 var(--fill));
+  box-shadow: inset 0 0 0 2px var(--chrome-dark);
+}
+.slider input::-moz-range-track {
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(to right, rgba(255, 210, 63, 0.55) var(--fill), #0a0f33 var(--fill));
+  box-shadow: inset 0 0 0 2px var(--chrome-dark);
+}
+.slider input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 32px;
+  height: 32px;
+  margin-top: -9px;
+  border-radius: 50%;
+  background: var(--lit);
+  box-shadow: 0 0 0 3px var(--chrome), 0 1px 10px rgba(255, 210, 63, 0.8);
+}
+.slider input::-moz-range-thumb {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--lit);
+  box-shadow: 0 0 0 3px var(--chrome), 0 1px 10px rgba(255, 210, 63, 0.8);
+}
+.slider input:disabled::-webkit-slider-runnable-track {
+  background: #0a0f33;
+}
+.slider input:disabled::-moz-range-track {
+  background: #0a0f33;
+}
+.slider input:disabled::-webkit-slider-thumb {
+  background: var(--chrome-dark);
+  box-shadow: 0 0 0 3px var(--chrome-dark);
+}
+.slider input:disabled::-moz-range-thumb {
+  background: var(--chrome-dark);
+  box-shadow: 0 0 0 3px var(--chrome-dark);
+}
+.slider input:focus-visible {
+  outline: 3px solid var(--lit);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
 .toggle input:focus-visible + .toggle-track {
   outline: 3px solid var(--lit);
   outline-offset: 3px;

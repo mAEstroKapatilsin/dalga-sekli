@@ -180,7 +180,16 @@ describe('settings', () => {
   it('defaults and round-trips', () => {
     const st = memoryStorage();
     expect(loadSettings(st)).toEqual(DEFAULT_SETTINGS);
-    saveSettings({ haptics: false, sound: true, reducedMotion: true }, st);
-    expect(loadSettings(st)).toEqual({ haptics: false, sound: true, reducedMotion: true });
+    const custom = { haptics: false, sound: true, reducedMotion: true, music: false, musicVolume: 0.25 };
+    saveSettings(custom, st);
+    expect(loadSettings(st)).toEqual(custom);
+  });
+
+  it('fills in music settings missing from an older save, and rejects an out-of-range volume', () => {
+    const st = memoryStorage();
+    st.setItem('dalga-sekli/settings', JSON.stringify({ v: 1, settings: { haptics: false, sound: false, reducedMotion: false } }));
+    expect(loadSettings(st)).toMatchObject({ haptics: false, music: true, musicVolume: 0.5 });
+    saveSettings({ ...DEFAULT_SETTINGS, musicVolume: 7 }, st);
+    expect(loadSettings(st).musicVolume).toBe(0.5);
   });
 });

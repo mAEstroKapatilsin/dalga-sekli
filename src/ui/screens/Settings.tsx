@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Backglass } from '../components/Backglass';
-import { RailButton, Table, Toggle } from '../components/Controls';
+import { RailButton, Slider, Table, Toggle } from '../components/Controls';
 import { useSettings } from '../settings';
 
 export function SettingsScreen({
@@ -28,7 +28,14 @@ export function SettingsScreen({
           checked={settings.haptics}
           onChange={(v) => update({ haptics: v })}
         />
-        <Toggle label="Sound" hint="Clicks and reveal chimes." checked={settings.sound} onChange={(v) => update({ sound: v })} />
+        <Toggle label="Music" hint="Lounge music while you play." checked={settings.music} onChange={(v) => update({ music: v })} />
+        <Slider
+          label="Music volume"
+          value={settings.musicVolume}
+          disabled={!settings.music}
+          onChange={(v) => update({ musicVolume: v })}
+        />
+        <Toggle label="Sound effects" hint="Clicks and reveal chimes." checked={settings.sound} onChange={(v) => update({ sound: v })} />
         <Toggle
           label="Reduce motion"
           hint="No lamp chases or rolling reels; screens switch instantly. Also follows your phone setting."

@@ -15,7 +15,9 @@ export default defineConfig({
       injectRegister: 'auto',
       includeAssets: ['icons/*.png', 'icons/*.svg'],
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,ico,webp,woff,woff2,ttf,json,webmanifest}'],
+        // mp3 is the background music: precached so it plays offline too.
+        globPatterns: ['**/*.{js,css,html,svg,png,ico,webp,woff,woff2,ttf,json,webmanifest,mp3}'],
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
       },
